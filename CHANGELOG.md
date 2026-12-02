@@ -10,7 +10,7 @@ The current version includes:
 - [Key User Field Extensibility](./Tutorials/31-Key-User-Field-Extensibility.md): Extend the Music Festival application with custom fields using key user extensibility and the Adapt UI capability.
 - [Email Functionality](./Tutorials/44-Email-Functionality.md): Added manual and automated email notification functionality using communication system and communication arrangement via SAP Cloud Connector.
 - [Background Processing of Enterprise Project Creation](./Tutorials/40-Integration-with-S4-Public-Cloud.md#enhance-the-business-logic-to-operate-on-sap-s4hana-cloud-public-edition-data): Enterprise Project creation in SAP S/4HANA Cloud Public Edition now runs as a background process using the background processing framework (bgRFC), paired with automatic refreshing of the Project Information facet.
-- [SAP S/4HANA Cloud Sponsoring Integration](./Tutorials/52-S4HANA-Sponsoring-Integration.md): Integrate the side-by-side application with SAP S/4HANA Cloud Public Edition for sponsoring scenarios.
+- [Showcase Cross-Stack Integration with SAP S/4HANA Cloud Public Edition](./Tutorials/52-S4HANA-Sponsoring-Integration.md): Enable cross-stack integration between SAP BTP ABAP environment and SAP S/4HANA Cloud Public Edition, allowing external systems to update the Music Festival Manager application with sponsoring information through secure APIs.
 - [Alternative Keys](./Tutorials/13-Develop-Business-Logic.md#alternative-keys-addition): Enable external systems to access entities using human-readable identifiers (such as a Music Festival ID) instead of technical UUIDs, simplifying integration scenarios.
 
 ## Version - April 2026
